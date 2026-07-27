@@ -1,0 +1,549 @@
+/* =================================
+   SMBR PREMIUM UI DESIGN
+================================= */
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Segoe UI",sans-serif;
+}
+
+
+
+body{
+
+    background:#F5F7FA;
+    color:#0B1F3A;
+
+}
+
+
+
+/* =================================
+   HERO SECTION
+================================= */
+
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:30px;
+
+    background:
+    linear-gradient(
+    135deg,
+    #0B1F3A,
+    #16345c
+    );
+
+    overflow:hidden;
+
+}
+
+
+
+.hero-content{
+
+    animation:
+    fadeUp 1.2s ease;
+
+}
+
+
+
+.hero h1{
+
+    font-size:80px;
+
+    color:white;
+
+    margin-bottom:10px;
+
+}
+
+
+
+.hero h2{
+
+    color:#D4AF37;
+
+    font-size:35px;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.hero p{
+
+    color:white;
+
+    font-size:18px;
+
+    max-width:600px;
+
+    margin:auto;
+
+    line-height:1.6;
+
+}
+
+
+
+
+/* =================================
+   BUTTONS
+================================= */
+
+
+.primary-btn,
+.save-btn{
+
+
+    border:none;
+
+    cursor:pointer;
+
+    padding:14px 30px;
+
+    margin-top:30px;
+
+    border-radius:30px;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+    background:#D4AF37;
+
+    color:#0B1F3A;
+
+    transition:0.4s;
+
+}
+
+
+
+.primary-btn:hover,
+.save-btn:hover{
+
+
+    transform:translateY(-5px);
+
+    box-shadow:
+    0 10px 30px rgba(212,175,55,0.5);
+
+
+}
+
+
+
+
+
+/* =================================
+   BLUETOOTH STATUS
+================================= */
+
+
+.status-box{
+
+
+    margin-top:25px;
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    background:white;
+
+    padding:12px 25px;
+
+    border-radius:30px;
+
+
+}
+
+
+
+#statusDot{
+
+
+    width:14px;
+
+    height:14px;
+
+    border-radius:50%;
+
+    background:red;
+
+    animation:pulse 2s infinite;
+
+}
+
+
+
+
+
+/* =================================
+   DASHBOARD
+================================= */
+
+
+.dashboard{
+
+    padding:60px 5%;
+
+}
+
+
+
+.section-title{
+
+
+    text-align:center;
+
+    font-size:35px;
+
+    margin-bottom:40px;
+
+}
+
+
+
+
+.medicine-grid{
+
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(5,1fr);
+
+    gap:25px;
+
+
+}
+
+
+
+
+
+/* =================================
+   MEDICINE CARD
+================================= */
+
+
+.medicine-card{
+
+
+    background:white;
+
+    border-radius:25px;
+
+    padding:25px;
+
+
+    box-shadow:
+    0 15px 35px rgba(0,0,0,0.08);
+
+
+    transition:0.4s;
+
+
+    animation:
+    fadeUp 1s ease;
+
+
+}
+
+
+
+
+.medicine-card:hover{
+
+
+    transform:
+    translateY(-12px);
+
+
+    box-shadow:
+
+    0 20px 45px rgba(11,31,58,0.2);
+
+
+}
+
+
+
+
+
+.medicine-card h3{
+
+
+    color:#0B1F3A;
+
+    margin-bottom:20px;
+
+    font-size:22px;
+
+}
+
+
+
+
+label{
+
+
+    display:block;
+
+    margin-top:15px;
+
+    font-weight:600;
+
+
+}
+
+
+
+input{
+
+
+    width:100%;
+
+    padding:12px;
+
+    margin-top:8px;
+
+    border-radius:12px;
+
+    border:
+
+    1px solid #ddd;
+
+    font-size:15px;
+
+}
+
+
+
+input:focus{
+
+
+    outline:none;
+
+    border-color:#D4AF37;
+
+    box-shadow:
+
+    0 0 10px rgba(212,175,55,.3);
+
+
+}
+
+
+
+.led{
+
+
+    margin-top:20px;
+
+    color:#666;
+
+    font-weight:bold;
+
+
+}
+
+
+
+
+
+/* =================================
+   FOOTER
+================================= */
+
+
+footer{
+
+
+    background:#0B1F3A;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+
+}
+
+
+
+
+/* =================================
+   ANIMATIONS
+================================= */
+
+
+@keyframes fadeUp{
+
+
+from{
+
+opacity:0;
+
+transform:
+translateY(50px);
+
+}
+
+
+to{
+
+opacity:1;
+
+transform:
+translateY(0);
+
+}
+
+
+}
+
+
+
+@keyframes pulse{
+
+
+0%{
+
+transform:scale(1);
+
+}
+
+
+50%{
+
+transform:scale(1.3);
+
+}
+
+
+100%{
+
+transform:scale(1);
+
+}
+
+
+}
+
+
+
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+
+
+@media(max-width:1200px){
+
+
+.medicine-grid{
+
+
+grid-template-columns:
+repeat(3,1fr);
+
+
+}
+
+
+}
+
+
+
+
+@media(max-width:768px){
+
+
+.hero h1{
+
+font-size:55px;
+
+}
+
+
+.hero h2{
+
+font-size:26px;
+
+}
+
+
+
+.medicine-grid{
+
+
+grid-template-columns:
+1fr;
+
+
+}
+
+
+
+.dashboard{
+
+padding:40px 20px;
+
+}
+
+
+}
+
+
+
+
+
+@media(max-width:480px){
+
+
+.hero h1{
+
+font-size:45px;
+
+}
+
+
+.hero p{
+
+font-size:15px;
+
+}
+
+
+
+.primary-btn{
+
+width:100%;
+
+}
+
+
+}

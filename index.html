@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SMBR - Smart Medicine Box Reminder</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- HEADER / HERO -->
+
+<header class="hero">
+
+
+<div class="hero-content">
+
+<h1>
+🩺 SMBR
+</h1>
+
+
+<h2>
+Smart Medicine Box Reminder
+</h2>
+
+
+<p>
+Manage medicine schedules intelligently with Bluetooth IoT technology.
+</p>
+
+
+<button id="connectBtn" class="primary-btn">
+Connect ESP32
+</button>
+
+
+<div class="status-box">
+
+<span id="statusDot"></span>
+
+<span id="statusText">
+Bluetooth Disconnected
+</span>
+
+</div>
+
+
+</div>
+
+
+</header>
+
+
+
+
+
+<!-- DASHBOARD -->
+
+
+<section class="dashboard">
+
+
+<h2 class="section-title">
+Medicine Dashboard
+</h2>
+
+
+
+<div class="medicine-grid">
+
+
+
+<!-- SLOT TEMPLATE -->
+
+<div class="medicine-card">
+
+
+<h3>
+🌅 Morning
+</h3>
+
+
+<label>
+Medicine Name
+</label>
+
+<input 
+type="text"
+id="name0"
+placeholder="Example: Vitamin">
+
+
+<label>
+Time
+</label>
+
+<input 
+type="time"
+id="time0">
+
+
+
+<label>
+Quantity
+</label>
+
+
+<input 
+type="number"
+id="qty0"
+value="1"
+min="1">
+
+
+
+<p class="led">
+LED Slot 1 🟡
+</p>
+
+
+
+<button 
+class="save-btn"
+onclick="saveMedicine(0)">
+Save
+</button>
+
+
+
+</div>
+
+
+
+
+
+<div class="medicine-card">
+
+
+<h3>
+☀️ Afternoon
+</h3>
+
+
+<label>
+Medicine Name
+</label>
+
+<input 
+type="text"
+id="name1"
+placeholder="Example: Tablet">
+
+
+<label>
+Time
+</label>
+
+<input 
+type="time"
+id="time1">
+
+
+
+<label>
+Quantity
+</label>
+
+
+<input 
+type="number"
+id="qty1"
+value="1"
+min="1">
+
+
+
+<p class="led">
+LED Slot 2 🟡
+</p>
+
+
+<button 
+class="save-btn"
+onclick="saveMedicine(1)">
+Save
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="medicine-card">
+
+
+<h3>
+🌆 Evening
+</h3>
+
+
+<label>
+Medicine Name
+</label>
+
+
+<input 
+type="text"
+id="name2"
+placeholder="Example: Calcium">
+
+
+
+<label>
+Time
+</label>
+
+<input 
+type="time"
+id="time2">
+
+
+
+<label>
+Quantity
+</label>
+
+
+<input 
+type="number"
+id="qty2"
+value="1"
+min="1">
+
+
+
+<p class="led">
+LED Slot 3 🟡
+</p>
+
+
+<button 
+class="save-btn"
+onclick="saveMedicine(2)">
+Save
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="medicine-card">
+
+
+<h3>
+🌙 Night
+</h3>
+
+
+<label>
+Medicine Name
+</label>
+
+
+<input 
+type="text"
+id="name3"
+placeholder="Example: Night Med">
+
+
+
+<label>
+Time
+</label>
+
+
+<input 
+type="time"
+id="time3">
+
+
+
+<label>
+Quantity
+</label>
+
+
+<input 
+type="number"
+id="qty3"
+value="1"
+min="1">
+
+
+
+<p class="led">
+LED Slot 4 🟡
+</p>
+
+
+
+<button 
+class="save-btn"
+onclick="saveMedicine(3)">
+Save
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="medicine-card">
+
+
+<h3>
+⭐ Extra
+</h3>
+
+
+<label>
+Medicine Name
+</label>
+
+
+<input 
+type="text"
+id="name4"
+placeholder="Example: Extra">
+
+
+
+<label>
+Time
+</label>
+
+
+<input 
+type="time"
+id="time4">
+
+
+
+<label>
+Quantity
+</label>
+
+
+<input 
+type="number"
+id="qty4"
+value="1"
+min="1">
+
+
+
+<p class="led">
+LED Slot 5 🟡
+</p>
+
+
+<button 
+class="save-btn"
+onclick="saveMedicine(4)">
+Save
+</button>
+
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<footer>
+
+<p>
+© 2026 Smart Medicine Box Reminder | ESP32 BLE IoT
+</p>
+
+</footer>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
